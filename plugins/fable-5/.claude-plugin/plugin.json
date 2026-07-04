@@ -1,0 +1,6 @@
+{
+  "name": "fable-5",
+  "version": "0.1.0",
+  "description": "Skills for prompting Claude Fable 5 and Claude Mythos 5. Includes prompting-fable-5 (annotated field guide to Anthropic's official doc) and additional skills for token-usage discipline and adjacent Fable-5 workflows.",
+  "author": { "name": "hkp", "url": "https://github.com/hkp" }
+}

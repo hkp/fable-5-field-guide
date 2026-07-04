@@ -1,0 +1,11 @@
+{
+  "name": "fable-5-field-guide",
+  "owner": { "name": "hkp" },
+  "plugins": [
+    {
+      "name": "fable-5",
+      "source": "./plugins/fable-5",
+      "description": "Skills for prompting Claude Fable 5 and Claude Mythos 5 — an annotated field guide to Anthropic's official prompting doc, plus community-sourced token-usage patterns."
+    }
+  ]
+}
